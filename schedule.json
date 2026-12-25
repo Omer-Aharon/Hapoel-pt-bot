@@ -1,12 +1,6 @@
 {
-  "last_update": "2026-12-25T11:07:40.538121",
+  "last_update": "2026-12-25T18:59:33.523811",
   "matches": {
-    "2026-12-25": {
-      "opponent": "הפועל ראשל\"צ",
-      "match_time_iso": "2026-12-25T14:00:00",
-      "match_id": 496547,
-      "is_home": false
-    },
     "2026-12-29": {
       "opponent": "מכבי חיפה",
       "match_time_iso": "2026-12-29T19:45:00",
@@ -71,6 +65,12 @@
       "opponent": "עירוני ק\"ש",
       "match_time_iso": "2027-03-06T20:00:00",
       "match_id": 481476,
+      "is_home": false
+    },
+    "2026-12-25": {
+      "opponent": "הפועל ראשל\"צ",
+      "match_time_iso": "2026-12-25T14:00:00",
+      "match_id": 496547,
       "is_home": false
     }
   }
